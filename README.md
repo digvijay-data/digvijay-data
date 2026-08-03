@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi 👋, I'm Digvijay Singh Chauhan
 
-<!--
-**digvijay-data/digvijay-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Aspiring Data Scientist | Machine Learning | Generative AI | LLMs
 
-Here are some ideas to get you started:
+I am a B.Tech graduate in Food Technology from Aligarh Muslim University with a strong interest in Data Science, Machine Learning, and Generative AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building end-to-end AI applications using Python, SQL, Machine Learning, Large Language Models (LLMs), and data visualization tools.
+
+---
+
+## 💻 Tech Stack
+
+- Python
+- SQL
+- Pandas
+- NumPy
+- Scikit-learn
+- Flask
+- Streamlit
+- LangChain
+- Git
+- GitHub
+- Power BI
+
+---
+
+## 🚀 Featured Projects
+
+### 📌 Customer Churn Prediction
+End-to-end machine learning project for predicting telecom customer churn using Python, Scikit-learn, and Flask.
+
+### 📌 Customer Churn LLM
+LLM-powered customer churn assistant using LangChain, RAG, FAISS, and Gemini.
+
+### 📌 Amazon Web Scraping
+Python-based Amazon product scraper with data analysis and an interactive Streamlit dashboard.
+
+---
+
+## 🌱 Currently Learning
+
+- Deep Learning
+- MLOps
+- Agentic AI
+- Advanced SQL
+
+---
+
+## 📫 Contact
+
+📧 Email: DigvijayChauhan219@gmail.com
+
+📍 Aligarh, Uttar Pradesh, India
