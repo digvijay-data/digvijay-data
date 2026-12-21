@@ -1,8 +1,12 @@
 <h1 align="center">Hi 👋, I'm Digvijay Singh Chauhan</h1>
 
 <p align="center">
-  <b>Data Scientist · Machine Learning · Generative AI</b><br/>
-  Food Technologist turned data scientist. I build end-to-end ML and LLM tools that turn messy business data into decisions.
+  <a href="https://github.com/digvijay-data"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0EA5E9&center=true&vCenter=true&width=720&lines=Data+Scientist+%7C+ML+%7C+Generative+AI;Food+Technologist+turned+Data+Scientist;Building+multi-agent+and+LLMOps+systems;Open+to+freelance+projects" alt="Typing intro"/></a>
+</p>
+
+<p align="center">
+  I build end-to-end ML, NLP and LLM systems that turn messy business data into decisions,<br/>
+  and I measure every one of them on held-out data before I call it done.
 </p>
 
 <p align="center">
@@ -12,21 +16,85 @@
   <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Full--time-22C55E?style=for-the-badge" alt="Open to freelance and full-time work"/>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Projects-16-111827?style=flat-square" alt="16 projects"/>
+  <img src="https://img.shields.io/badge/Food%20Tech%20%C3%97%20AI-4-F59E0B?style=flat-square" alt="4 Food Tech projects"/>
+  <img src="https://img.shields.io/badge/NLP%20%26%20LLM-5-8B5CF6?style=flat-square" alt="5 NLP and LLM projects"/>
+  <img src="https://img.shields.io/badge/Agentic%20AI%20%26%20LLMOps-2-EC4899?style=flat-square" alt="2 Agentic AI and LLMOps projects"/>
+  <img src="https://img.shields.io/badge/ML%20%26%20Analytics-5-10B981?style=flat-square" alt="5 ML and analytics projects"/>
+  <img src="https://img.shields.io/badge/Every%20repo-tests%20%2B%20CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="Every repo has tests and CI"/>
+</p>
+
 ---
 
 ## 🧑‍🔬 About me
 
 - 🎓 **B.Tech in Food Technology**, Zakir Husain College of Engineering & Technology, **Aligarh Muslim University** (2022 – 2026)
-- 🍛 My edge: I combine **food-science domain knowledge** (shelf life, food safety, adulteration, nutrition) with **ML, NLP and LLMs**
-- 🛠️ **14 end-to-end projects** on GitHub, each with a working Streamlit / web app, tests, CI, an architecture diagram and measured results
-- 💼 **Freelancing**: I build dashboards, ML models, NLP pipelines and LLM assistants for small businesses and teams
+- 🍛 My edge: **food-science domain knowledge** (shelf life, food safety, adulteration, nutrition) combined with **ML, NLP, LLMs and agents**
+- 🛠️ **16 end-to-end projects**, each with a working app, tests, CI, an architecture diagram and honest, reproducible metrics
+- 💼 **Freelancing**: dashboards, ML models, NLP pipelines, LLM assistants and AI agents for small businesses and teams
 - 📜 IBM Machine Learning Professional Certificate · IBM Python for Data Science, AI & Development
 - 🧪 Job simulations: **BCG X** Data Science (churn modelling) · **Tata iQ** GenAI-Powered Data Analytics (delinquency risk)
 - 📍 Aligarh, Uttar Pradesh, India
 
 ---
 
-## 🚀 Featured projects
+## 📈 My progression
+
+How my work has grown, from first scripts to production-style AI systems. Each level builds on the one before it.
+
+| Level | What I learned to do | Projects that prove it |
+|:---:|---|---|
+| **1** 🐍 | **Data foundations**: Python, SQL, web scraping, cleaning, dashboards | [Amazon Nestlé Scraping](https://github.com/digvijay-data/amazon-nestle-web-scraping) |
+| **2** 📉 | **Classical ML**: feature engineering, model selection, cross-validation, threshold tuning, SHAP, deployment as a web app and API | [Customer Churn Prediction](https://github.com/digvijay-data/customer-churn-prediction) · BCG X & Tata iQ simulations · IBM ML certificate |
+| **3** 💬 | **GenAI apps**: RAG with hybrid retrieval, LangGraph workflows, LLM extraction with rule-based safety nets | [Churn AI Assistant](https://github.com/digvijay-data/customer-churn-llm) · [AIVOA](https://github.com/digvijay-data/aivoa-complaint-system) |
+| **4** 🏭 | **Domain products**: 10 business-focused systems in food tech, tax, legal, support and HR, with optimisation, computer vision, anomaly detection and forecasting | [Food Tech × AI](#-food-technology--ai) · [NLP & LLM](#-nlp-llm--genai-applications) · [ML & Analytics](#-machine-learning--data-analytics) |
+| **5** 🤖 | **Agentic AI & LLMOps**: multi-agent orchestration with human approval and fact-checking, LLM evaluation, regression gates, guardrails, tracing | [Multi-Agent Analyst](https://github.com/digvijay-data/multi-agent-analyst) · [evalguard](https://github.com/digvijay-data/llm-eval-guardrails) |
+
+---
+
+## ⭐ Latest: Agentic AI & LLMOps
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [Multi-Agent Analyst](https://github.com/digvijay-data/multi-agent-analyst)
+
+Ask a business question in plain English and get a **fact-checked, cited report**. A planner drafts the steps, **you approve the plan**, SQL / document / web agents gather evidence in parallel, an analyst finds the drivers, a writer drafts the report and a **fact-checker verifies every number**.
+
+- ✅ **100%** answer accuracy on a 30-question benchmark
+- ✅ **916** numbers fact-checked, 100% grounded and cited
+- ✅ **20/20** unsafe SQL attacks blocked by the guard
+- ⚡ p95 **0.21 s** per question (demo mode)
+
+`LangGraph` `Claude` `DuckDB` `pgvector` `MCP` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [evalguard: LLM Evaluation & Guardrails](https://github.com/digvijay-data/llm-eval-guardrails)
+
+Tests a RAG or agent app for **hallucination, accuracy, refusals, safety, cost and latency**, and **blocks the pull request** when quality drops in a statistically meaningful way.
+
+- 🚦 Caught a silent regression: refusal accuracy 100% → 0%, McNemar **p = 0.0001**
+- 💸 Final release: **−95% cost**, −74% p95 latency, hallucination 5.8%
+- ⚖️ Judge calibrated: **κ 0.98** on injected faults
+- 🔒 Indian PII (Aadhaar, PAN, UPI) redaction: **100%** precision and recall on held-out set
+
+`Claude` `FastAPI` `Next.js` `OpenTelemetry` `SQLAlchemy`
+
+</td>
+</tr>
+<tr>
+<td><img src="assets/multi_agent_report.png" alt="Multi-Agent Analyst: a fact-checked report on why returns spiked"/></td>
+<td><img src="assets/evalguard_dashboard.png" alt="evalguard dashboard comparing four releases of a support bot"/></td>
+</tr>
+</table>
+
+---
+
+## 🚀 All projects
 
 ### 🍲 Food Technology × AI
 
@@ -59,6 +127,29 @@
 
 > Some projects use realistic synthetic or sample data where real data can't be shared. Each README says which, and how the results were measured.
 
+### 🎥 See them in action
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/digvijay-data/food-shelf-life-predictor/main/docs/screenshots/demo.gif" width="49%" alt="Shelf-life predictor demo"/>
+  <img src="https://raw.githubusercontent.com/digvijay-data/gst-invoice-fraud-detector/main/docs/demo.gif" width="49%" alt="GST fraud detector demo"/>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/digvijay-data/voc-action-engine/main/docs/images/demo.gif" width="49%" alt="VOC action engine demo"/>
+  <img src="https://raw.githubusercontent.com/digvijay-data/food-adulteration-detection/main/docs/demo.gif" width="49%" alt="Food adulteration detection demo"/>
+</p>
+
+---
+
+## ✅ How I build every project
+
+| Practice | Why it matters to a client |
+|---|---|
+| **Business problem first**: every README starts with who has the problem and what it costs | You see the value before the code |
+| **Honest evaluation**: baselines, held-out sets that are never tuned on, and known misses listed | Numbers you can trust and re-run |
+| **Works without an API key**: LLM features fall back to offline rules or models | Demos never break, costs stay under control |
+| **Tests + CI** (pytest, ruff, GitHub Actions) on every repo | Changes don't silently break things |
+| **A usable app** (Streamlit, FastAPI, Flask or React) plus docs, diagrams and a demo GIF | Non-technical teams can use it on day one |
+
 ---
 
 ## 🛠️ Tech stack
@@ -67,6 +158,7 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black"/>
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 
@@ -78,23 +170,27 @@
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
 <img src="https://img.shields.io/badge/Optimisation%20(MILP%2FLP)-2E7D32?style=flat-square"/>
 
-**GenAI & NLP**<br/>
+**GenAI, agents & LLMOps**<br/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG%20%2B%20FAISS-0467DF?style=flat-square"/>
 <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
 <img src="https://img.shields.io/badge/Groq%20%2F%20Llama-F55036?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAG%20%2B%20FAISS%20%2F%20pgvector-0467DF?style=flat-square"/>
+<img src="https://img.shields.io/badge/MCP-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLM%20Evals%20%26%20Guardrails-EC4899?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
 
 **Apps, deployment & tooling**<br/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 
 ---
 
@@ -102,6 +198,8 @@
 
 | Need | Example from my work |
 |---|---|
+| **AI agents that answer business questions** from your data and documents | Multi-Agent Analyst |
+| **Testing and guardrails for an LLM app** you already have | evalguard |
 | **Predictive models** (churn, risk, demand, shelf life) | Churn Prediction, Food Waste Advisor, Shelf-Life Predictor |
 | **Fraud & anomaly detection** | GST Invoice Fraud Detector |
 | **LLM assistants & document AI** (RAG, extraction, triage) | Churn AI Assistant, Contract Risk Analyzer, AIVOA |
@@ -109,13 +207,11 @@
 | **Interactive dashboards & web scraping** | Job Market Analyzer, Creator Analytics, Amazon Nestlé Scraper |
 | **Food-industry analytics** (quality, safety, nutrition) | Adulteration Detection, Recipe & Nutrition Optimizer |
 
-Every project ships with clean code, tests, CI, documentation and a demo app, so you can run it, verify it and hand it to your team.
-
 ---
 
-## 🌱 Currently learning
+## 🌱 Next on my list
 
-Deep Learning · MLOps · Agentic AI · Advanced SQL
+Deep Learning · MLOps at scale · Fine-tuning small models · Advanced SQL
 
 ---
 
@@ -123,4 +219,4 @@ Deep Learning · MLOps · Agentic AI · Advanced SQL
 
 📧 **digvijaychauhan219@gmail.com** · 💼 [LinkedIn](https://linkedin.com/in/digvijaychauhan219) · 🌐 [Portfolio website](https://github.com/digvijay-data/personal-website-) · 📍 Aligarh, Uttar Pradesh, India
 
-<p align="center"><i>Open to freelance projects, internships and full-time Data Science / ML roles.</i></p>
+<p align="center"><i>Open to freelance projects, internships and full-time Data Science / ML / AI roles.</i></p>
