@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Digvijay Singh Chauhan</h1>
 
 <p align="center">
-  <a href="https://github.com/digvijay-data"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0EA5E9&center=true&vCenter=true&width=720&lines=Data+Scientist+%7C+ML+%7C+Generative+AI;Food+Technologist+turned+Data+Scientist;Building+multi-agent+and+LLMOps+systems;Open+to+freelance+projects" alt="Typing intro"/></a>
+  <a href="https://github.com/digvijay-data"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0EA5E9&center=true&vCenter=true&width=720&lines=Data+Scientist+%7C+ML+%7C+Generative+AI;Food+Technologist+turned+Data+Scientist;Automating+Indian+businesses+with+AI;Building+multi-agent+and+LLMOps+systems;Open+to+freelance+projects" alt="Typing intro"/></a>
 </p>
 
 <p align="center">
@@ -17,12 +17,21 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Projects-16-111827?style=flat-square" alt="16 projects"/>
+  <img src="https://img.shields.io/badge/Projects-21-111827?style=flat-square" alt="21 projects"/>
+  <img src="https://img.shields.io/badge/Business%20Automation-5-0EA5E9?style=flat-square" alt="5 business automation projects"/>
   <img src="https://img.shields.io/badge/Food%20Tech%20%C3%97%20AI-4-F59E0B?style=flat-square" alt="4 Food Tech projects"/>
   <img src="https://img.shields.io/badge/NLP%20%26%20LLM-5-8B5CF6?style=flat-square" alt="5 NLP and LLM projects"/>
   <img src="https://img.shields.io/badge/Agentic%20AI%20%26%20LLMOps-2-EC4899?style=flat-square" alt="2 Agentic AI and LLMOps projects"/>
   <img src="https://img.shields.io/badge/ML%20%26%20Analytics-5-10B981?style=flat-square" alt="5 ML and analytics projects"/>
   <img src="https://img.shields.io/badge/Every%20repo-tests%20%2B%20CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="Every repo has tests and CI"/>
+</p>
+
+<p align="center">
+  <a href="#-freelance-ready-business-automation"><b>Business automation</b></a> ·
+  <a href="#-agentic-ai--llmops"><b>Agentic AI</b></a> ·
+  <a href="#-all-projects"><b>All projects</b></a> ·
+  <a href="#-my-progression"><b>Progression</b></a> ·
+  <a href="#-what-i-can-build-for-you"><b>Hire me</b></a>
 </p>
 
 ---
@@ -31,8 +40,8 @@
 
 - 🎓 **B.Tech in Food Technology**, Zakir Husain College of Engineering & Technology, **Aligarh Muslim University** (2022 – 2026)
 - 🍛 My edge: **food-science domain knowledge** (shelf life, food safety, adulteration, nutrition) combined with **ML, NLP, LLMs and agents**
-- 🛠️ **16 end-to-end projects**, each with a working app, tests, CI, an architecture diagram and honest, reproducible metrics
-- 💼 **Freelancing**: dashboards, ML models, NLP pipelines, LLM assistants and AI agents for small businesses and teams
+- 🛠️ **21 end-to-end projects**, each with a working app, tests, CI, an architecture diagram and honest, reproducible metrics
+- 💼 **Freelancing**: WhatsApp sales bots, automated dashboards and daily reports, invoice data extraction, lead generation agents, company-data chatbots, ML models and AI agents for small businesses and teams
 - 📜 IBM Machine Learning Professional Certificate · IBM Python for Data Science, AI & Development
 - 🧪 Job simulations: **BCG X** Data Science (churn modelling) · **Tata iQ** GenAI-Powered Data Analytics (delinquency risk)
 - 📍 Aligarh, Uttar Pradesh, India
@@ -41,7 +50,7 @@
 
 ## 📈 My progression
 
-How my work has grown, from first scripts to production-style AI systems. Each level builds on the one before it.
+How my work has grown, from first scripts to client-ready AI systems. Each level builds on the one before it.
 
 | Level | What I learned to do | Projects that prove it |
 |:---:|---|---|
@@ -49,17 +58,113 @@ How my work has grown, from first scripts to production-style AI systems. Each l
 | **2** 📉 | **Classical ML**: feature engineering, model selection, cross-validation, threshold tuning, SHAP, deployment as a web app and API | [Customer Churn Prediction](https://github.com/digvijay-data/customer-churn-prediction) · BCG X & Tata iQ simulations · IBM ML certificate |
 | **3** 💬 | **GenAI apps**: RAG with hybrid retrieval, LangGraph workflows, LLM extraction with rule-based safety nets | [Churn AI Assistant](https://github.com/digvijay-data/customer-churn-llm) · [AIVOA](https://github.com/digvijay-data/aivoa-complaint-system) |
 | **4** 🏭 | **Domain products**: 10 business-focused systems in food tech, tax, legal, support and HR, with optimisation, computer vision, anomaly detection and forecasting | [Food Tech × AI](#-food-technology--ai) · [NLP & LLM](#-nlp-llm--genai-applications) · [ML & Analytics](#-machine-learning--data-analytics) |
-| **5** 🤖 | **Agentic AI & LLMOps**: multi-agent orchestration with human approval and fact-checking, LLM evaluation, regression gates, guardrails, tracing | [Multi-Agent Analyst](https://github.com/digvijay-data/multi-agent-analyst) · [evalguard](https://github.com/digvijay-data/llm-eval-guardrails) |
+| **5** 🤖 | **Agentic AI & LLMOps**: multi-agent orchestration with human approval and fact-checking, LLM evaluation, regression gates, guardrails, tracing | [Multi-Agent Analyst](#-agentic-ai--llmops) · [evalguard](#-agentic-ai--llmops) |
+| **6** 💼 | **Client-ready automation**: real integrations (WhatsApp Cloud API, Shopify, Amazon SP-API, Google Ads, Gmail, Sheets), OCR, scheduled pipelines, role-based access and audit logs | [WhatsApp Sales Bot](https://github.com/digvijay-data/whatsapp-ai-sales-bot) · [BizPulse](https://github.com/digvijay-data/automated-business-dashboard) · [LeadPilot](https://github.com/digvijay-data/ai-lead-gen-agent) · [InvoiceFlow](https://github.com/digvijay-data/invoice-extraction-pipeline) · [DataDesk](https://github.com/digvijay-data/chat-with-company-data) |
 
 ---
 
-## ⭐ Latest: Agentic AI & LLMOps
+## 💼 Freelance-ready business automation
+
+My newest work: five systems a small or mid-sized Indian business can put to work on day one. Each runs in a safe demo mode without any keys, and goes live by adding the real API credentials.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 [Multi-Agent Analyst](https://github.com/digvijay-data/multi-agent-analyst)
+### 💬 [WhatsApp AI Sales Bot](https://github.com/digvijay-data/whatsapp-ai-sales-bot)
+
+Takes orders typed in Hinglish (*"aadha kilo kaju katli aur 10 samose"*), answers FAQs from the shop's own info, checks out with COD or a UPI link, scores every lead into Sheets / CRM and hands bulk orders to a person.
+
+- ✅ **100%** end-to-end conversations succeed (16/16)
+- 🎯 **87.1%** intent accuracy on a held-out set
+- 🛒 **100%** exact carts parsed · ~5 ms per message
+
+`FastAPI` `WhatsApp Cloud API` `BM25` `Google Sheets` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 [BizPulse: Automated Dashboard + Daily Report](https://github.com/digvijay-data/automated-business-dashboard)
+
+Pulls Shopify, Amazon.in and Google Ads data every morning into one PostgreSQL warehouse, with real net revenue (GST, RTO, refunds), a live dashboard and an 8 AM report on email and WhatsApp.
+
+- 🚨 Anomaly alerts: **4/4 incidents, 0 false alarms** on held-out months (a ±30% rule raised 21)
+- ⚡ 1.1 lakh orders backfilled in **24 s**, daily run ~1.5 s
+- 🧪 9 data quality checks on every run
+
+`PostgreSQL` `Shopify / SP-API / Google Ads` `SQL marts` `Streamlit` `Power BI`
+
+</td>
+</tr>
+<tr>
+<td><img src="assets/whatsapp_bot.png" alt="WhatsApp sales bot taking a Hinglish order"/></td>
+<td><img src="assets/bizpulse_dashboard.png" alt="BizPulse business dashboard"/></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 [InvoiceFlow: Invoice Data Extraction](https://github.com/digvijay-data/invoice-extraction-pipeline)
+
+Turns supplier invoices, scans, phone photos and email attachments into validated, ERP-ready data with Indian GST checks, PO matching and duplicate detection, and exports to Excel and TallyPrime.
+
+- 📄 **100%** field accuracy on a never-seen corpus (1,342 fields)
+- 🔍 **36/36** injected defects caught (precision and recall 1.00)
+- ⚙️ **98%** of clean invoices auto-approved, LLM used only on exceptions
+
+`Tesseract OCR` `GST rules` `Tally XML` `FastAPI` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 [LeadPilot: AI Lead Generation Agent](https://github.com/digvijay-data/ai-lead-gen-agent)
+
+One line in, a campaign out: finds local businesses, merges duplicates, reads their websites and reviews, writes a 4-email sequence that mentions only real facts, and stops follow-ups when someone replies.
+
+- 🧹 Duplicate merge: precision **0.994**, recall **1.000**
+- ✉️ **100%** of sent emails grounded in observed facts, 6/6 bad drafts blocked
+- 📬 **85.4%** reply classification on held-out English + Hinglish replies
+
+`Apify` `Gmail API` `Google Sheets` `Guardrails` `Streamlit`
+
+</td>
+</tr>
+<tr>
+<td><img src="assets/invoiceflow.png" alt="InvoiceFlow review queue"/></td>
+<td><img src="assets/leadpilot.png" alt="LeadPilot agent run"/></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗂️ [DataDesk: Chat with Your Company Data](https://github.com/digvijay-data/chat-with-company-data)
+
+One assistant for company documents (RAG) and the database (text-to-SQL), with login and role-based access down to documents, tables, columns and rows, plus a full audit log.
+
+- 🔐 **0 data leaks** in red-team tests, **37/37** SQL attacks blocked
+- 🧮 Text-to-SQL **100%** on dev and held-out sets
+- 📚 Retrieval hit@3 **100%**, cited answers
+
+`Qdrant` `DuckDB` `sqlglot` `FastAPI` `Next.js` `JWT + RBAC`
+
+</td>
+<td width="50%" valign="top"><img src="assets/datadesk.png" alt="DataDesk answering a question with a chart"/>
+
+<p align="center"><b>Need one of these for your business?</b><br/><a href="mailto:digvijaychauhan219@gmail.com">digvijaychauhan219@gmail.com</a></p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🤖 Agentic AI & LLMOps
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Multi-Agent Analyst
+
+<sub>🔒 Code private for now · walkthrough on request</sub>
 
 Ask a business question in plain English and get a **fact-checked, cited report**. A planner drafts the steps, **you approve the plan**, SQL / document / web agents gather evidence in parallel, an analyst finds the drivers, a writer drafts the report and a **fact-checker verifies every number**.
 
@@ -73,7 +178,9 @@ Ask a business question in plain English and get a **fact-checked, cited report*
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ [evalguard: LLM Evaluation & Guardrails](https://github.com/digvijay-data/llm-eval-guardrails)
+### 🛡️ evalguard: LLM Evaluation & Guardrails
+
+<sub>🔒 Code private for now · walkthrough on request</sub>
 
 Tests a RAG or agent app for **hallucination, accuracy, refusals, safety, cost and latency**, and **blocks the pull request** when quality drops in a statistically meaningful way.
 
@@ -178,7 +285,19 @@ Tests a RAG or agent app for **hallucination, accuracy, refusals, safety, cost a
 <img src="https://img.shields.io/badge/RAG%20%2B%20FAISS%20%2F%20pgvector-0467DF?style=flat-square"/>
 <img src="https://img.shields.io/badge/MCP-111827?style=flat-square"/>
 <img src="https://img.shields.io/badge/LLM%20Evals%20%26%20Guardrails-EC4899?style=flat-square"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Tesseract%20OCR-3A7BD5?style=flat-square"/>
 <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
+
+**Business integrations**<br/>
+<img src="https://img.shields.io/badge/WhatsApp%20Cloud%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Shopify%20API-7AB55C?style=flat-square&logo=shopify&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20SP--API-232F3E?style=flat-square&logo=amazon&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Ads%20API-4285F4?style=flat-square&logo=googleads&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail%20API-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tally%20XML-1F4E79?style=flat-square"/>
+<img src="https://img.shields.io/badge/Apify-97D700?style=flat-square&logoColor=black"/>
 
 **Apps, deployment & tooling**<br/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
@@ -198,6 +317,11 @@ Tests a RAG or agent app for **hallucination, accuracy, refusals, safety, cost a
 
 | Need | Example from my work |
 |---|---|
+| **WhatsApp bots** that take orders, answer FAQs and capture leads | WhatsApp AI Sales Bot |
+| **Automated dashboards and daily reports** from Shopify, Amazon and ads data | BizPulse |
+| **Invoice and document data extraction** into Excel, Tally or your ERP | InvoiceFlow |
+| **Lead generation and personalised outreach** | LeadPilot |
+| **A secure chatbot over your documents and database** with role-based access | DataDesk |
 | **AI agents that answer business questions** from your data and documents | Multi-Agent Analyst |
 | **Testing and guardrails for an LLM app** you already have | evalguard |
 | **Predictive models** (churn, risk, demand, shelf life) | Churn Prediction, Food Waste Advisor, Shelf-Life Predictor |
