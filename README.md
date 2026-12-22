@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Digvijay Singh Chauhan</h1>
 
 <p align="center">
-  <a href="https://github.com/digvijay-data"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0EA5E9&center=true&vCenter=true&width=720&lines=Data+Scientist+%7C+ML+%7C+Generative+AI;Food+Technologist+turned+Data+Scientist;Automating+Indian+businesses+with+AI;Building+multi-agent+and+LLMOps+systems;Open+to+freelance+projects" alt="Typing intro"/></a>
+  <a href="https://github.com/digvijay-data"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0EA5E9&center=true&vCenter=true&width=720&lines=Data+Scientist+%7C+ML+%7C+Generative+AI;Food+Technologist+turned+Data+Scientist;Automating+Indian+businesses+with+AI;Securing+and+scaling+production+AI;Building+multi-agent+and+LLMOps+systems;Open+to+freelance+projects" alt="Typing intro"/></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Projects-21-111827?style=flat-square" alt="21 projects"/>
+  <img src="https://img.shields.io/badge/Projects-26-111827?style=flat-square" alt="26 projects"/>
+  <img src="https://img.shields.io/badge/Production%20AI%20%26%20Security-5-DC2626?style=flat-square" alt="5 production AI and security projects"/>
   <img src="https://img.shields.io/badge/Business%20Automation-5-0EA5E9?style=flat-square" alt="5 business automation projects"/>
   <img src="https://img.shields.io/badge/Food%20Tech%20%C3%97%20AI-4-F59E0B?style=flat-square" alt="4 Food Tech projects"/>
   <img src="https://img.shields.io/badge/NLP%20%26%20LLM-5-8B5CF6?style=flat-square" alt="5 NLP and LLM projects"/>
@@ -27,6 +28,7 @@
 </p>
 
 <p align="center">
+  <a href="#-production-ai-voice-security-cost--compliance"><b>Production AI</b></a> ·
   <a href="#-freelance-ready-business-automation"><b>Business automation</b></a> ·
   <a href="#-agentic-ai--llmops"><b>Agentic AI</b></a> ·
   <a href="#-all-projects"><b>All projects</b></a> ·
@@ -40,8 +42,8 @@
 
 - 🎓 **B.Tech in Food Technology**, Zakir Husain College of Engineering & Technology, **Aligarh Muslim University** (2022 – 2026)
 - 🍛 My edge: **food-science domain knowledge** (shelf life, food safety, adulteration, nutrition) combined with **ML, NLP, LLMs and agents**
-- 🛠️ **21 end-to-end projects**, each with a working app, tests, CI, an architecture diagram and honest, reproducible metrics
-- 💼 **Freelancing**: WhatsApp sales bots, automated dashboards and daily reports, invoice data extraction, lead generation agents, company-data chatbots, ML models and AI agents for small businesses and teams
+- 🛠️ **26 end-to-end projects**, each with a working app, tests, CI, an architecture diagram and honest, reproducible metrics
+- 💼 **Freelancing**: voice receptionists, WhatsApp sales bots, browser automation agents, DPDP compliance scans, LLM cost cutting, automated dashboards and daily reports, invoice data extraction, lead generation agents, company-data chatbots, ML models and AI agents for small businesses and teams
 - 📜 IBM Machine Learning Professional Certificate · IBM Python for Data Science, AI & Development
 - 🧪 Job simulations: **BCG X** Data Science (churn modelling) · **Tata iQ** GenAI-Powered Data Analytics (delinquency risk)
 - 📍 Aligarh, Uttar Pradesh, India
@@ -50,7 +52,7 @@
 
 ## 📈 My progression
 
-How my work has grown, from first scripts to client-ready AI systems. Each level builds on the one before it.
+How my work has grown, from first scripts to production AI systems that are secure, cheap to run and compliant. Each level builds on the one before it.
 
 | Level | What I learned to do | Projects that prove it |
 |:---:|---|---|
@@ -60,12 +62,106 @@ How my work has grown, from first scripts to client-ready AI systems. Each level
 | **4** 🏭 | **Domain products**: 10 business-focused systems in food tech, tax, legal, support and HR, with optimisation, computer vision, anomaly detection and forecasting | [Food Tech × AI](#-food-technology--ai) · [NLP & LLM](#-nlp-llm--genai-applications) · [ML & Analytics](#-machine-learning--data-analytics) |
 | **5** 🤖 | **Agentic AI & LLMOps**: multi-agent orchestration with human approval and fact-checking, LLM evaluation, regression gates, guardrails, tracing | [Multi-Agent Analyst](#-agentic-ai--llmops) · [evalguard](#-agentic-ai--llmops) |
 | **6** 💼 | **Client-ready automation**: real integrations (WhatsApp Cloud API, Shopify, Amazon SP-API, Google Ads, Gmail, Sheets), OCR, scheduled pipelines, role-based access and audit logs | [WhatsApp Sales Bot](https://github.com/digvijay-data/whatsapp-ai-sales-bot) · [BizPulse](https://github.com/digvijay-data/automated-business-dashboard) · [LeadPilot](https://github.com/digvijay-data/ai-lead-gen-agent) · [InvoiceFlow](https://github.com/digvijay-data/invoice-extraction-pipeline) · [DataDesk](https://github.com/digvijay-data/chat-with-company-data) |
+| **7** 🛡️ | **Production AI engineering**: real-time voice on a CPU, MCP agent security, LLM cost routing, browser agents with approval gates, DPDP Act compliance | [Voice AI Receptionist](https://github.com/digvijay-data/voice-ai-receptionist) · [toolgate](https://github.com/digvijay-data/mcp-security-gateway) · [LLM Cost Router](https://github.com/digvijay-data/llm-cost-router) · [Browser Ops Agent](https://github.com/digvijay-data/browser-ops-agent) · [DPDP Scanner](https://github.com/digvijay-data/dpdp-compliance-scanner) |
+
+---
+
+## 🛡️ Production AI: voice, security, cost & compliance
+
+My latest five: the problems teams hit once AI leaves the demo. Each runs without an API key and reports what it gets wrong, not only what it gets right.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📞 [Voice AI Receptionist](https://github.com/digvijay-data/voice-ai-receptionist)
+
+"Asha" answers a clinic's phone in Hindi, Hinglish and English: books, moves and cancels appointments, can be interrupted mid-sentence, and connects staff in an emergency. Speech recognition, dialogue and voice all run on a normal CPU.
+
+- 📅 **18 of 20** simulated spoken calls ended with the right booking (noisy 8 kHz line)
+- ⚡ **1.0 s** median reply time, measured on the caller's side
+- 🙊 0 of 6 "haan haan" nods made her stop talking
+
+`FastAPI WebSockets` `Twilio / Exotel` `Silero VAD` `ONNX ASR` `Piper TTS`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 [toolgate: MCP Security Gateway](https://github.com/digvijay-data/mcp-security-gateway)
+
+Sits between AI agents and MCP servers: approves tool definitions, enforces per-role argument rules, asks a person when it matters, and keeps a tamper-evident audit log.
+
+- 🛡️ Attacks that worked: **12 of 12** direct → **1 of 12** through the gateway (the one left is out of reach for any gateway)
+- ✅ **11 of 11** normal tasks still worked
+- 🧾 Poisoned descriptions, hidden instructions and secret leaks blocked
+
+`MCP Python SDK` `Starlette` `Pydantic` `sqlglot` `SQLite`
+
+</td>
+</tr>
+<tr>
+<td><img src="assets/voice_receptionist.png" alt="Voice receptionist dashboard with booked appointments"/></td>
+<td><img src="assets/toolgate.png" alt="toolgate approvals queue"/></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💸 [LLM Cost Router](https://github.com/digvijay-data/llm-cost-router)
+
+A drop-in gateway (change one `base_url`) that sends each request to the cheapest model that can handle it, caches answers, enforces team budgets and survives provider outages.
+
+- 💰 **73% cheaper** than always using the best model, at the same quality (0.775 vs 0.773)
+- 📊 Tested on **3,541** questions with real answers from **8 models** (Stanford HELM)
+- 🔁 Fallback across providers, per-team budgets
+
+`FastAPI` `ONNX MiniLM` `NumPy` `SQLite` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 [Browser Ops Agent](https://github.com/digvijay-data/browser-ops-agent)
+
+Keys bills, files claims and pays vendors in web portals that have no API. Finds fields by meaning so a redesign doesn't break it, and a network-level gate blocks any submit a person didn't approve.
+
+- 🎯 **120 / 120** correct on portals with wording it had never seen, **0** wrong data
+- 🤖 Scripts by label or by id: **0 / 120** on the same portals
+- ✋ Every submit approved by a person, full audit trail
+
+`Playwright` `RapidFuzz` `SciPy` `FastAPI` `SQLite`
+
+</td>
+</tr>
+<tr>
+<td><img src="assets/cost_router.png" alt="LLM cost router savings dashboard"/></td>
+<td><img src="assets/browser_ops.png" alt="Browser ops agent waiting for approval"/></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚖️ [DPDP Compliance Scanner](https://github.com/digvijay-data/dpdp-compliance-scanner)
+
+Finds Indian personal data (Aadhaar, PAN, ABHA, UPI and 22 more types) in databases, files, documents and scans, maps where it lives, and checks it against the DPDP Act 2023 and Rules 2025 with a fix for each gap. Data never leaves your machine.
+
+- 🔎 **F1 0.888** on a fresh test set, first run (synthetic data)
+- 📈 **0.911 vs 0.640** F1 over plain regex on the six shared types
+- 📋 26 gap rules, SQL masking, redaction and a draft privacy notice
+
+`SQLAlchemy` `Tesseract OCR` `pdfplumber` `FastAPI` `Streamlit`
+
+</td>
+<td width="50%" valign="top"><img src="assets/dpdp_scanner.png" alt="DPDP compliance gap report"/>
+
+<p align="center"><b>Putting AI into production?</b><br/><a href="mailto:digvijaychauhan219@gmail.com">digvijaychauhan219@gmail.com</a></p>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 💼 Freelance-ready business automation
 
-My newest work: five systems a small or mid-sized Indian business can put to work on day one. Each runs in a safe demo mode without any keys, and goes live by adding the real API credentials.
+Five systems a small or mid-sized Indian business can put to work on day one. Each runs in a safe demo mode without any keys, and goes live by adding the real API credentials.
 
 <table>
 <tr>
@@ -289,6 +385,13 @@ Tests a RAG or agent app for **hallucination, accuracy, refusals, safety, cost a
 <img src="https://img.shields.io/badge/Tesseract%20OCR-3A7BD5?style=flat-square"/>
 <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
 
+**Voice, browser & security**<br/>
+<img src="https://img.shields.io/badge/Twilio%20%2F%20Exotel-F22F46?style=flat-square&logo=twilio&logoColor=white"/>
+<img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP%20Security-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/DPDP%20Act%202023-FF9933?style=flat-square"/>
+
 **Business integrations**<br/>
 <img src="https://img.shields.io/badge/WhatsApp%20Cloud%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
 <img src="https://img.shields.io/badge/Shopify%20API-7AB55C?style=flat-square&logo=shopify&logoColor=white"/>
@@ -317,6 +420,11 @@ Tests a RAG or agent app for **hallucination, accuracy, refusals, safety, cost a
 
 | Need | Example from my work |
 |---|---|
+| **A voice receptionist** that answers calls and books appointments in Hindi and English | Voice AI Receptionist |
+| **Security for AI agents** that use tools (MCP) | toolgate |
+| **Cutting your LLM bill** without losing quality | LLM Cost Router |
+| **Automating data entry in web portals** with no API | Browser Ops Agent |
+| **DPDP Act readiness**: find personal data and close the gaps | DPDP Compliance Scanner |
 | **WhatsApp bots** that take orders, answer FAQs and capture leads | WhatsApp AI Sales Bot |
 | **Automated dashboards and daily reports** from Shopify, Amazon and ads data | BizPulse |
 | **Invoice and document data extraction** into Excel, Tally or your ERP | InvoiceFlow |
