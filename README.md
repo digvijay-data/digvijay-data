@@ -28,7 +28,7 @@ Checks every card payment on Kafka in milliseconds and explains each block. On r
 <td width="50%" valign="top">
 
 **[ERP data migration agent](https://github.com/digvijay-data/erp-data-migration-agent)**<br/>
-Moves a company from an old ERP into Odoo and proves that every record arrived. It moved **57,021 records into a real Odoo 20 with 0 differences**, and it caught planted faults in 94 of 95 trials. Checking row counts alone caught 20.<br/>
+Moves a company from an old ERP into Odoo and proves that every record arrived. It moved **57,021 records into a real Odoo 20 with 0 differences**, and it caught all 98 planted faults (30 kinds). Checking row counts alone caught 20.<br/>
 <sub>Python · Odoo 20 JSON-2 API · FastAPI · React + TypeScript</sub>
 
 </td>
@@ -48,7 +48,7 @@ Retrains, tests and rolls out a power-demand forecasting model on Kubernetes, us
 <td width="50%" valign="top">
 
 **[Data engineering pipeline](https://github.com/digvijay-data/data-engineering-pipeline)**<br/>
-Loads **26.4 million real bike trips** from three US cities, with weather, through Airflow and dbt, and refuses bad files before they reach a dashboard. The quality gate caught 137 of 156 deliberately broken files. It also found that Chicago had quietly replaced every station id in June 2025.<br/>
+Loads **26.4 million real bike trips** from three US cities, with weather, through Airflow and dbt, and refuses bad files before they reach a dashboard. The quality gate caught 154 of 165 deliberately broken copies of real files. It also found that Chicago had quietly replaced every station id in June 2025.<br/>
 <sub>Airflow · dbt · BigQuery / DuckDB · Streamlit</sub>
 
 </td>
@@ -88,17 +88,17 @@ Turns a shop's existing cameras into footfall, queue and empty-shelf numbers, wi
 | Project | What it does | Result |
 |---|---|---|
 | [Voice AI receptionist](https://github.com/digvijay-data/voice-ai-receptionist) | Answers a clinic's phone in Hindi, Hinglish and English and books appointments, all on a CPU | Right booking in 18 of 20 simulated calls, 1.0 s median reply |
-| [MCP security gateway](https://github.com/digvijay-data/mcp-security-gateway) | Sits between AI agents and their tools: approves tools, enforces rules, asks a person | Attacks that worked: 12 of 12 direct, 1 of 12 through the gateway |
+| [MCP security gateway](https://github.com/digvijay-data/mcp-security-gateway) | Sits between AI agents and their tools: approves tools, enforces rules, asks a person | Attacks that worked: 13 of 13 direct, 1 of 13 through the gateway |
 | [LLM cost router](https://github.com/digvijay-data/llm-cost-router) | Sends each request to the cheapest model that can handle it | 73% cheaper at the same quality, on 3,541 Stanford HELM questions |
 | [Browser ops agent](https://github.com/digvijay-data/browser-ops-agent) | Does data entry in web portals with no API, and asks before it submits | 120 of 120 correct on unseen portal wording, 0 wrong entries |
 | [Company research agent](https://github.com/digvijay-data/company-research-agent) | Writes a company brief where every fact links to the sentence it came from | 99.7% of planted errors caught |
-| [Chat with company data](https://github.com/digvijay-data/chat-with-company-data) | One assistant for documents and the database, with role-based access down to rows | 0 leaks in red-team tests, text-to-SQL 15 of 15 on the held-out set |
+| [Chat with company data](https://github.com/digvijay-data/chat-with-company-data) | One assistant for documents and the database, with role-based access down to rows | 0 leaks in red-team tests, 32 of 32 SQL attacks blocked (demo company) |
 | [Proofdesk (AI SaaS)](https://github.com/digvijay-data/ai-saas-platform) | Multi-tenant SaaS that answers security questionnaires from a company's own policies | Right passage in the top 8 for 60 of 72 real questions |
 | [Contract risk analyzer](https://github.com/digvijay-data/contract-risk-analyzer) | Flags risky clauses and suggests wording to send back | F1 0.86 on 102 real contracts (CUAD); non-competes found 20 of 23 |
-| [Support ticket intelligence](https://github.com/digvijay-data/support-ticket-intelligence) | Classifies, prioritises and routes tickets, and drafts replies | 91.0% across 77 intents on real banking questions (BANKING77) |
-| [Voice of customer engine](https://github.com/digvijay-data/voc-action-engine) | Turns reviews and tickets into ranked issues with an owner | Catches 84% of real complaints, up from 42% with a standard tool |
+| [Support ticket intelligence](https://github.com/digvijay-data/support-ticket-intelligence) | Classifies, prioritises and routes tickets, and drafts replies | 91.0% across 77 intents on real banking questions (BANKING77), 83% handled automatically |
+| [Voice of customer engine](https://github.com/digvijay-data/voc-action-engine) | Turns reviews and tickets into ranked issues with an owner | Catches 84% of real complaints (a standard tool: 42%), 15 of 17 food-safety incidents |
 | [Customer churn assistant (RAG)](https://github.com/digvijay-data/customer-churn-llm) | Answers questions from a project's docs and shows its sources | hit@3 100% on 54 questions, refuses off-topic ones |
-| [AIVOA complaint system](https://github.com/digvijay-data/aivoa-complaint-system) | Pharma complaint intake with LangGraph, plus a safety net for adverse events | Every adverse event caught on a held-out set |
+| [AIVOA complaint system](https://github.com/digvijay-data/aivoa-complaint-system) | Pharma complaint intake with LangGraph, plus a safety net for adverse events | Caught 25 of 33 reactions in 180 real descriptions (old rules: 9) |
 | Multi-agent analyst | Planner, SQL, document and fact-checking agents write a cited report | Every one of 916 report numbers traced to evidence · *code on request* |
 | evalguard | Tests an LLM app for hallucination and blocks a release that gets worse | Caught a silent regression (p = 0.0001) · *code on request* |
 
@@ -107,30 +107,30 @@ Turns a shop's existing cameras into footfall, queue and empty-shelf numbers, wi
 | Project | What it does | Result |
 |---|---|---|
 | [WhatsApp sales bot](https://github.com/digvijay-data/whatsapp-ai-sales-bot) | Takes orders typed in Hinglish, checks out with COD or UPI, and logs every lead | 16 of 16 test conversations completed, 87% intent accuracy held out |
-| [Automated business dashboard](https://github.com/digvijay-data/automated-business-dashboard) | Pulls Shopify, Amazon and Google Ads data every morning and sends an 8 AM report | 4 of 4 incidents, 0 false alarms (a ±30% rule raised 21) |
+| [Automated business dashboard](https://github.com/digvijay-data/automated-business-dashboard) | Pulls Shopify, Amazon and Google Ads data every morning and sends an 8 AM report | 4 of 4 incidents, 0 false alarms (a ±30% rule raised 21), on demo data |
 | [Shopify inventory forecaster](https://github.com/digvijay-data/shopify-inventory-forecaster) | Tells a store what to reorder and when, and writes the purchase orders | 63% fewer lost sales at the same stock value (real demand, simulated stock) |
-| [Invoice extraction pipeline](https://github.com/digvijay-data/invoice-extraction-pipeline) | Reads invoices, scans and photos into Tally/ERP data, with GST checks | 36 of 36 planted defects caught, 98% of clean invoices auto-approved |
-| [AI lead generation agent](https://github.com/digvijay-data/ai-lead-gen-agent) | Finds local businesses and writes outreach that only mentions real facts | Duplicate merge precision 0.994, 6 of 6 bad drafts blocked |
-| [n8n reputation agent](https://github.com/digvijay-data/n8n-reputation-agent) | Drafts replies to Google reviews and sends the sensitive ones to the owner on Telegram | 10 workflows, 20 end-to-end tests in real n8n |
-| [DPDP compliance scanner](https://github.com/digvijay-data/dpdp-compliance-scanner) | Finds Indian personal data in databases and files and checks it against the DPDP Act | F1 0.888 on a fresh test set, first run |
+| [Invoice extraction pipeline](https://github.com/digvijay-data/invoice-extraction-pipeline) | Reads invoices, scans and photos into Tally/ERP data, with GST checks | 36 of 36 planted defects caught, 98% of clean invoices auto-approved (synthetic invoices) |
+| [AI lead generation agent](https://github.com/digvijay-data/ai-lead-gen-agent) | Finds local businesses and writes outreach that only mentions real facts | Duplicate merge precision 0.994, 6 of 6 bad drafts blocked (synthetic businesses) |
+| [n8n reputation agent](https://github.com/digvijay-data/n8n-reputation-agent) | Drafts replies to Google reviews and sends the sensitive ones to the owner on Telegram | 10 workflows, 21 end-to-end tests in a real n8n |
+| [DPDP compliance scanner](https://github.com/digvijay-data/dpdp-compliance-scanner) | Finds Indian personal data in databases and files and checks it against the DPDP Act | F1 0.888 on a fresh synthetic test set, first run |
 
 ### Food technology
 
 | Project | What it does | Result |
 |---|---|---|
-| [Shelf-life predictor](https://github.com/digvijay-data/food-shelf-life-predictor) | Predicts how many days a batch really lasts from its storage conditions | R² 0.963, mean error 1.0 day |
-| [Adulteration detection](https://github.com/digvijay-data/food-adulteration-detection) | Spots metanil yellow, brick powder and papaya seeds in spice photos | 93.3% accuracy over 8 classes |
-| [Food waste advisor](https://github.com/digvijay-data/food-waste-advisor) | Tells a kitchen how much of each dish to cook tomorrow | 29% less food wasted on 4 unseen months |
+| [Shelf-life predictor](https://github.com/digvijay-data/food-shelf-life-predictor) | Predicts how many days a batch really lasts from its storage conditions | R² 0.963, mean error 1.0 day (simulated batches) |
+| [Adulteration detection](https://github.com/digvijay-data/food-adulteration-detection) | Spots metanil yellow, brick powder and papaya seeds in spice photos | 93.3% accuracy over 8 classes (synthetic images) |
+| [Food waste advisor](https://github.com/digvijay-data/food-waste-advisor) | Tells a kitchen how much of each dish to cook tomorrow | 36% less unsold on a real French bakery's till data; 29% less waste on a simulated kitchen |
 | [Recipe and nutrition optimizer](https://github.com/digvijay-data/smart-recipe-nutrition-optimizer) | Cheapest Indian day of meals that meets every ICMR-NIN target, on real IFCT 2017 data | A full day from ₹37 to ₹92 |
 
 ### ML and analytics
 
 | Project | What it does | Result |
 |---|---|---|
-| [GST invoice fraud detector](https://github.com/digvijay-data/gst-invoice-fraud-detector) | Finds fake invoices and circular trading, and gives the reason for each alert | ROC-AUC 0.989, 97.4% of fraud caught |
+| [GST invoice fraud detector](https://github.com/digvijay-data/gst-invoice-fraud-detector) | Finds fake invoices and circular trading, and gives the reason for each alert | 96.9% of fraud caught, 2.3% of genuine invoices flagged (simulated data) |
 | [Customer churn prediction](https://github.com/digvijay-data/customer-churn-prediction) | Scores churn risk with SHAP reasons and turns it into a call list | Catches 72% of churners on the IBM Telco data |
-| [Job market skill analyzer](https://github.com/digvijay-data/Job-market-skill-demand-analyzer) | Skill demand and salary premium across 12,000 Indian tech job posts | GenAI share of postings 3.8% → 19.6% |
-| [Creator analytics](https://github.com/digvijay-data/creator-analytics-idea-generator) | Works out what performs on a channel and ranks new content ideas | Evening posts +27% |
+| [Job market skill analyzer](https://github.com/digvijay-data/Job-market-skill-demand-analyzer) | What employers ask for, by role and city, across 94,291 real Indian job posts (2023–2025) | SQL in 62% of posts, Python in 61% |
+| [Creator analytics](https://github.com/digvijay-data/creator-analytics-idea-generator) | Works out what performs on a channel and ranks new content ideas | On 300 real channels, the ideas it rated highest got 1.69x the usual views |
 | [Amazon Nestlé scraping](https://github.com/digvijay-data/amazon-nestle-web-scraping) | Scrapes, cleans and compares price per 100 g in a dashboard | 189 listings, 29 brands |
 
 Some of these use synthetic data where real data can't be shared. Each README says which, and how the numbers were measured.
