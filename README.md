@@ -99,7 +99,7 @@ Turns a shop's existing cameras into footfall, queue and empty-shelf numbers, wi
 | [Voice of customer engine](https://github.com/digvijay-data/voc-action-engine) | Turns reviews and tickets into ranked issues with an owner | Catches 84% of real complaints (a standard tool: 42%), 15 of 17 food-safety incidents |
 | [Customer churn assistant (RAG)](https://github.com/digvijay-data/customer-churn-llm) | Answers questions from a project's docs and shows its sources | hit@3 100% on 54 questions, refuses off-topic ones |
 | [AIVOA complaint system](https://github.com/digvijay-data/aivoa-complaint-system) | Pharma complaint intake with LangGraph, plus a safety net for adverse events | Caught 25 of 33 reactions in 180 real descriptions (old rules: 9) |
-| Multi-agent analyst | Planner, SQL, document and fact-checking agents write a cited report | Every one of 916 report numbers traced to evidence · *code on request* |
+| Multi-agent analyst | Planner, SQL, document and fact-checking agents write a cited report | Its fact-checker catches 92% of 2,806 planted errors (first version: 38%) · *code on request* |
 | evalguard | Tests an LLM app for hallucination and blocks a release that gets worse | Caught a silent regression (p = 0.0001) · *code on request* |
 
 ### Automation for small businesses
